@@ -16,6 +16,7 @@ export const services = {
       description:
         "Interfaces designed around your brand and your customers, not a recycled template — clean navigation, mobile-first layouts, and a consistent design system.",
       tags: ["Figma", "Design Systems", "Prototyping", "User Research"],
+      href: "/ui-ux-design-bhubaneswar",
     },
     {
       title: "Digital Marketing & Growth",

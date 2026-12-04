@@ -6,10 +6,11 @@ import { Work } from "@/components/sections/Work";
 import { Testimonials } from "@/components/sections/Testimonials";
 import { Plans } from "@/components/sections/Plans";
 import { Team } from "@/components/sections/Team";
+import { Faq } from "@/components/sections/Faq";
 import { Contact } from "@/components/sections/Contact";
 import { JsonLd } from "@/components/seo/JsonLd";
-import { homeSeo } from "@/content/seo";
-import { organizationSchema, pageMetadata, websiteSchema } from "@/lib/seo";
+import { homeFaqs, homeSeo } from "@/content/seo";
+import { faqSchema, organizationSchema, pageMetadata, websiteSchema } from "@/lib/seo";
 
 // PLACEHOLDER CHECKLIST — replace before launch:
 // - Plans pricing (src/content/plans.ts): confirm current INR pricing is still accurate.
@@ -27,7 +28,7 @@ export const metadata: Metadata = pageMetadata({
 export default function Home() {
   return (
     <>
-      <JsonLd data={[organizationSchema(), websiteSchema()]} />
+      <JsonLd data={[organizationSchema(), websiteSchema(), faqSchema(homeFaqs)]} />
       <Hero />
       <About />
       <Services />
@@ -35,6 +36,7 @@ export default function Home() {
       <Testimonials />
       <Plans />
       <Team />
+      <Faq />
       <Contact />
     </>
   );

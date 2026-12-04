@@ -46,8 +46,19 @@ export function organizationSchema() {
     },
     geo: { "@type": "GeoCoordinates", ...site.geo },
     hasMap: site.mapsUrl,
+    priceRange: "₹6,999 - ₹70,000",
+    openingHoursSpecification: [
+      {
+        "@type": "OpeningHoursSpecification",
+        dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+        opens: "10:00",
+        closes: "19:00",
+      },
+    ],
     areaServed: [
       { "@type": "City", name: "Bhubaneswar" },
+      { "@type": "City", name: "Cuttack" },
+      { "@type": "City", name: "Sambalpur" },
       { "@type": "State", name: "Odisha" },
       { "@type": "Country", name: "India" },
     ],
@@ -127,5 +138,39 @@ export function faqSchema(faqs: { question: string; answer: string }[]) {
       name: faq.question,
       acceptedAnswer: { "@type": "Answer", text: faq.answer },
     })),
+  };
+}
+
+export function articleSchema({
+  title,
+  description,
+  slug,
+  publishedAt,
+  authorName,
+}: {
+  title: string;
+  description: string;
+  slug: string;
+  publishedAt: string;
+  authorName: string;
+}) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    headline: title,
+    description,
+    url: `${site.url}/blog/${slug}`,
+    datePublished: publishedAt,
+    dateModified: publishedAt,
+    inLanguage: "en-IN",
+    author: {
+      "@type": "Person",
+      name: authorName,
+    },
+    publisher: { "@id": orgId },
+    mainEntityOfPage: {
+      "@type": "WebPage",
+      "@id": `${site.url}/blog/${slug}`,
+    },
   };
 }

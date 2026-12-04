@@ -13,17 +13,14 @@ import {
   WhatsappIcon,
 } from "@/components/icons/SocialIcons";
 
-// "Careers", "Blog", "Privacy Policy", and "Terms of Use" are placeholder
-// links only — none of these pages exist yet. Build them and swap in real
-// hrefs before launch (see the placeholder checklist in README.md).
 // The footer is a server component with no pathname, so in-page links are
 // always written as "/#section" — they resolve correctly from every route.
 const companyLinks = [
   { label: "About Us", href: "/#about" },
-  { label: "Careers", href: null },
-  { label: "Blog", href: null },
-  { label: "Privacy Policy", href: null },
-  { label: "Terms of Use", href: null },
+  { label: "FAQ", href: "/#faq" },
+  { label: "Blog", href: "/blog" },
+  { label: "Privacy Policy", href: "/privacy-policy" },
+  { label: "Terms of Use", href: "/terms-of-use" },
 ];
 
 export function Footer() {
