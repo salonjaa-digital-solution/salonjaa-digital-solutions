@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { blogPosts } from "@/content/blog";
 import { site } from "@/content/site";
-import { breadcrumbSchema, pageMetadata } from "@/lib/seo";
+import { blogCollectionSchema, breadcrumbSchema, pageMetadata } from "@/lib/seo";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { SectionLabel } from "@/components/ui/SectionLabel";
 import { GlassCard } from "@/components/ui/GlassCard";
@@ -20,6 +20,7 @@ export default function BlogIndexPage() {
     <>
       <JsonLd
         data={[
+          blogCollectionSchema(blogPosts),
           breadcrumbSchema([
             { name: "Home", path: "/" },
             { name: "Blog", path: "/blog" },

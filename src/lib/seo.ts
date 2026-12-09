@@ -34,8 +34,10 @@ export function organizationSchema() {
     alternateName: [site.shortName, "Salonjaa Digital Solutions Bhubaneswar"],
     url: site.url,
     logo: `${site.url}/images/logo-mark.png`,
+    image: `${site.url}/opengraph-image`,
     description: site.description,
     telephone: phoneE164,
+    email: team.kumar.email,
     address: {
       "@type": "PostalAddress",
       streetAddress: site.address.line1,
@@ -172,5 +174,22 @@ export function articleSchema({
       "@type": "WebPage",
       "@id": `${site.url}/blog/${slug}`,
     },
+  };
+}
+
+export function blogCollectionSchema(posts: { title: string; slug: string; publishedAt: string }[]) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "Blog",
+    name: `${site.name} Blog`,
+    url: `${site.url}/blog`,
+    inLanguage: "en-IN",
+    publisher: { "@id": orgId },
+    blogPost: posts.map((post) => ({
+      "@type": "BlogPosting",
+      headline: post.title,
+      url: `${site.url}/blog/${post.slug}`,
+      datePublished: post.publishedAt,
+    })),
   };
 }

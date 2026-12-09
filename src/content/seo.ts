@@ -202,6 +202,80 @@ export const servicePages: ServicePage[] = [
       },
     ],
   },
+  {
+    slug: "web-development-cuttack",
+    name: "Web Development in Cuttack",
+    title: "Web Development Company in Cuttack, Odisha | Salonjaa",
+    description:
+      "Custom websites, e-commerce stores & SEO for businesses in Cuttack, Odisha. Fast Next.js builds with domain, hosting & SSL from ₹6,999.",
+    eyebrow: "Web development · Cuttack",
+    h1: "Web Development in Cuttack, Odisha",
+    intro:
+      "Salonjaa Digital Solutions builds custom, mobile-first websites, e-commerce stores, and booking portals for businesses, clinics, and retailers across Cuttack and the Twin City region. Work directly with our Bhubaneswar-based developers and marketing team from first wireframe to launch.",
+    includes: [
+      "Custom responsive design built around your brand — never recycled templates",
+      "Fast Next.js & React websites with on-page and local SEO baked in",
+      "WhatsApp, contact forms, Google Maps and Razorpay/UPI integrations",
+      "Domain registration, hosting, SSL certificates and ongoing maintenance",
+      "Direct communication via call, WhatsApp and our online client portal",
+    ],
+    pricingNote:
+      "Plans start at ₹6,999 (Plan A Bronze) up to ₹70,000 (Plan E Diamond). Final pricing is confirmed after a free consultation.",
+    faqs: [
+      {
+        question: "Do you serve businesses in Cuttack from Bhubaneswar?",
+        answer:
+          "Yes. We are based nearby in Khandagiri, Bhubaneswar and regularly serve businesses across Cuttack and the Twin City area via in-person or online consultations.",
+      },
+      {
+        question: "What is included in your Cuttack website packages?",
+        answer:
+          "Every plan includes mobile-responsive design, basic to advanced SEO, contact forms, Google Maps integration, and domain/hosting management.",
+      },
+      {
+        question: "Can you help my Cuttack business rank on Google?",
+        answer:
+          "Yes. We build clean technical SEO, local structured data, and fast-loading pages designed to support local search visibility in Cuttack and Odisha.",
+      },
+    ],
+  },
+  {
+    slug: "web-development-sambalpur",
+    name: "Web Development in Sambalpur",
+    title: "Web Development Company in Sambalpur, Odisha | Salonjaa",
+    description:
+      "Custom websites, retail showcases & SEO for businesses in Sambalpur, Odisha. Mobile-first Next.js builds with WhatsApp & hosting from ₹6,999.",
+    eyebrow: "Web development · Sambalpur",
+    h1: "Web Development in Sambalpur, Odisha",
+    intro:
+      "From retail showrooms like Ridhi Sidhi in Sambalpur to clinics and growing service businesses across Western Odisha, Salonjaa Digital Solutions builds fast, mobile-first websites, e-commerce portals, and local SEO campaigns handled by one dedicated team.",
+    includes: [
+      "Custom product showcases, e-commerce stores and booking websites",
+      "Direct WhatsApp enquiry and consultation workflows for local shoppers",
+      "Mobile-first layouts optimized for fast browsing across Odisha",
+      "Local SEO, Google Maps integration and structured data built in",
+      "End-to-end domain, hosting, SSL and support via our client portal",
+    ],
+    pricingNote:
+      "Plans start at ₹6,999 (MRP). Reach out on WhatsApp or via our contact form for a tailored quote.",
+    faqs: [
+      {
+        question: "Have you built websites for businesses in Sambalpur?",
+        answer:
+          "Yes. We built the online showcase for Ridhi Sidhi (ridhisidhigarments.shop), a menswear showroom in Sambalpur, Odisha, complete with product categories and WhatsApp styling enquiries.",
+      },
+      {
+        question: "How do we collaborate if we are in Sambalpur?",
+        answer:
+          "You work directly with our developer and marketing lead via phone, WhatsApp, and our online client portal where you can track your plan, domain status, and payments.",
+      },
+      {
+        question: "Do you handle domain, hosting, and SEO together?",
+        answer:
+          "Yes. One team manages your design, development, domain, hosting, SSL, and SEO so nothing gets lost between separate vendors.",
+      },
+    ],
+  },
 ];
 
 /** Routes that should never appear in search results. */
